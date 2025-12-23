@@ -52,3 +52,9 @@ if ($temp >= 0 && $temp <= 30 && $isSunny) {
 }
 ?>
 
+<?php
+for ($i = 0; $i < 5; $i++) {
+    echo "Hello {$i}<br>";
+}
+?>
+
