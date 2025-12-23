@@ -19,15 +19,28 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 ?>
 
 <?php
-$age = 25;
-if ($age >= 18 && $age < 100) {
-    echo "You may enter the site.";
-} else if ($age >= 100) {
-    echo "You are too old to enter.";
-} else {
-    echo "You must be 18+ to enter.";
+$grade = 'B';
+switch ($grade) {
+    case 'A':
+        echo "You did great!";
+        break;
+    case 'B':
+        echo "You did good!";
+        break;
+    case 'C':
+        echo "You did okay.";
+        break;
+    case 'D':
+        echo "You did poorly.";
+        break;
+    case 'F':
+        echo "You failed.";
+        break;
+    default:
+        echo "{$grade} is not a valid grade.";
 }
 ?>
+
 
 <?php
 $temp = 25;
