@@ -5,11 +5,15 @@
 </form>
 
 <?php
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $counter = $_POST['counter'];
-    for ($i = 1; $i <= $counter; $i++) {
-        echo $i . "<br>";
+$seconds = 0;
+$running = true;
+while ($running) {
+    $seconds++;
+    echo "Seconds: {$seconds}<br>";
+    if ($seconds >= 10) { // Условный выход из цикла
+        $running = false;
     }
 }
 ?>
+
 
