@@ -28,3 +28,14 @@ if ($age >= 18 && $age < 100) {
     echo "You must be 18+ to enter.";
 }
 ?>
+
+<?php
+$temp = 25;
+$isSunny = true;
+if ($temp >= 0 && $temp <= 30 && $isSunny) {
+    echo "The weather is good.";
+} else {
+    echo "The weather is bad.";
+}
+?>
+
